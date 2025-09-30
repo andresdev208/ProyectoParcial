@@ -1,6 +1,6 @@
 # ProyectoParcial
 Actividad: Construcción de una Aplicación Web Modularizada
-# Proyecto: Aplicación Web Modularizada - [Nombre del Negocio]
+# Proyecto: Aplicación Web Modularizada - [Tech Zone]
 
 Este proyecto es una aplicación web desarrollada como parte de la actividad académica de Desarrollo Web. La aplicación simula una tienda online para [Nombre del Negocio], implementando conceptos clave de modularización y componentización con HTML, CSS y JavaScript puro.
 

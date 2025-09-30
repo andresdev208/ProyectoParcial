@@ -3,18 +3,64 @@
     "name": "Laptop Ultraligera X1",
     "description": "Ideal para profesionales en movimiento. Batería de larga duración y 16GB de RAM.",
     "price": "$1,100",
-    "image": "imagenes/laptop.png"
+    "image": "/imagenes/laptop.png",
+    "type": "laptops"
   },
+    {
+    "name": "Laptop Gamer Pro G7",
+    "description": "Potencia extrema para gaming con tarjeta gráfica dedicada, 32GB de RAM y pantalla de 144Hz.",
+    "price": "$1,850",
+    "image": "/imagenes/Laptop Gamer Pro G7.png",
+    "type": "laptops"
+  },
+  {
+    "name": "Chromebook Flex 3",
+    "description": "Perfecta para estudiantes y navegación web. Ligera, rápida y con batería para todo el día.",
+    "price": "$350",
+    "image": "/imagenes/Chromebook Flex 3.jpg",
+    "type": "laptops"
+  },  
   {
     "name": "Smartphone Pro Max",
     "description": "Cámara de alta resolución de 108MP y pantalla OLED de 6.7 pulgadas.",
     "price": "$950",
-    "image": "imagenes/celular.jpg"
+    "image": "/imagenes/celular.jpg",
+    "type": "smartphones"
+  },
+  {
+    "name": "Smartphone Lite G5",
+    "description": "El equilibrio perfecto entre precio y rendimiento. Ideal para el día a día con una batería de larga duración.",
+    "price": "$450",
+    "image": "/imagenes/Smartphone Lite G5.webp",
+    "type": "smartphones"
+  },
+  {
+    "name": "Smartphone Rugged T1",
+    "description": "Diseñado para resistir caídas, agua y polvo. Perfecto para trabajos pesados y aventuras al aire libre.",
+    "price": "$600",
+    "image": "/imagenes/Smartphone Rugged T1.jpg",
+    "type": "smartphones"
   },
   {
     "name": "Auriculares TWS",
     "description": "Sonido envolvente con cancelación de ruido activa y 24 horas de autonomía.",
     "price": "$150",
-    "image": "imagenes/images.jpeg"
+    "image": "/imagenes/images.jpeg",
+    "type": "accesorios"
+  },
+  {
+    "name": "Power Bank 20,000mAh",
+    "description": "Batería externa de alta capacidad para cargar tus dispositivos varias veces. Con carga rápida USB-C.",
+    "price": "$60",
+    "image": "/imagenes/Power Bank 20,000mAh.webp",
+    "type": "accesorios"
+  },
+   {
+    "name": "Smartwatch Chrono S5",
+    "description": "Monitorea tu salud y actividad física. Recibe notificaciones y paga sin contacto. Resistente al agua.",
+    "price": "$280",
+    "image": "/imagenes/Smartwatch Chrono S5.jpg",
+    "type": "accesorios"
   }
+
 ]
